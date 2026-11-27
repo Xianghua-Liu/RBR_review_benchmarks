@@ -1,0 +1,38 @@
+{
+  "title": "RBR review benchmarks: two-member truss and semicircular arch (GDC, Updated Lagrangian)",
+  "upload_type": "software",
+  "description": "Source code, input data and computed equilibrium paths of the two benchmarks in Section 2.4 of X. Liu, H. Xu, D.-S. Yang, Y. Xu, Y.-B. Yang, Review of rigid body rule in computational nonlinear analysis of framed structures with excursion to looping postbuckling response. Both benchmarks use the generalized displacement control (GDC) method of Yang and Shieh (1990) with Updated Lagrangian elements: the two-member truss (Python) compares a rigid-body-qualified force recovery with one that violates the rigid body rule, and the semicircular arch (MATLAB) traces the looping path with the rigid-body-qualified force recovery.",
+  "creators": [
+    {
+      "name": "Liu, Xianghua",
+      "affiliation": "School of Civil Engineering, Chongqing University; State Key Laboratory of Safety and Resilience of Civil Engineering in Mountain Area, Chongqing University"
+    },
+    {
+      "name": "Xu, Hao",
+      "affiliation": "School of Civil Engineering, Chongqing University; State Key Laboratory of Safety and Resilience of Civil Engineering in Mountain Area, Chongqing University; State Key Laboratory of Disaster Reduction in Civil Engineering, Tongji University"
+    },
+    {
+      "name": "Yang, Der-Sheng",
+      "affiliation": "State Key Laboratory of Disaster Reduction in Civil Engineering, Tongji University; College of Civil Engineering, Tongji University"
+    },
+    {
+      "name": "Xu, Yemeng",
+      "affiliation": "School of Civil Engineering, Chongqing University"
+    },
+    {
+      "name": "Yang, Yeong-Bin",
+      "affiliation": "School of Civil Engineering, Chongqing University; State Key Laboratory of Safety and Resilience of Civil Engineering in Mountain Area, Chongqing University"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "rigid body rule",
+    "geometric nonlinearity",
+    "generalized displacement control",
+    "updated Lagrangian",
+    "force recovery",
+    "postbuckling",
+    "looping path"
+  ]
+}

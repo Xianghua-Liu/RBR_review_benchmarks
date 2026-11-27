@@ -5,8 +5,6 @@ Source code, input data and computed equilibrium paths of the two benchmarks in 
 > X. Liu, H. Xu, D.-S. Yang, Y. Xu, Y.-B. Yang, *Review of rigid body rule in computational nonlinear analysis of
 > framed structures with excursion to looping postbuckling response* (under review).
 
-**Note.** Only this README and the LICENSE are published at present. The source code, input data and computed results listed below will be released after the paper is accepted.
-
 Both benchmarks use the generalized displacement control (GDC) method of Yang and Shieh (1990) with Updated
 Lagrangian elements. The truss example compares a rigid-body-qualified force recovery with one that violates the
 rigid body rule (RBR) under the same GDC procedure; the arch example traces the looping path with the

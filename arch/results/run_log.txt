@@ -1,0 +1,5 @@
+MATLAB    : 9.13.0.2049777 (R2022b)
+start     : 28-Nov-2026 00:40:02
+E1 done   : 106.3 s
+E5 done   : 134.4 s
+total     : 137.0 s
